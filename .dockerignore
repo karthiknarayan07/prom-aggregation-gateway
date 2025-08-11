@@ -1,0 +1,47 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Git
+.git/
+
+# Output of build tools
+/bin/
+/build/
+/dist/
+
+# Vendor directory (if you use Go modules, you might want to keep this)
+vendor/
+
+# Dependency directories
+Godeps/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Go coverage files
+*.coverprofile
+*.cov
+*.coverage
+
+# Environment files
+.env
+.env.*
+
+# build of this project
+prom-aggregation-gateway
